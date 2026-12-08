@@ -30,4 +30,4 @@
 
 1. Clona este repositorio o descárgalo en formato ZIP:
    ```bash
-   git clone [https://github.com/tu-usuario/fuerza-y-vida.git](https://github.com/tu-usuario/fuerza-y-vida.git)
+   git clone [https://github.com/judithcaminero/fuerza_y_vida.git](https://github.com/judithcaminero/fuerza_y_vida.git)
