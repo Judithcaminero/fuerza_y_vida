@@ -1,0 +1,13 @@
+FUERZA Y VIDA - versión app móvil (PWA)
+
+Qué es: la misma web, instalable en el móvil, con icono propio, pantalla completa y funcionamiento sin conexión.
+
+Cómo instalarla (hace falta publicarla en una dirección https):
+1. Sube TODA esta carpeta a un hosting gratuito (Netlify Drop, GitHub Pages, Cloudflare Pages...).
+2. Abre la dirección en el móvil.
+   - Android (Chrome): menú ⋮ > "Instalar aplicación".
+   - iPhone (Safari): botón Compartir > "Añadir a pantalla de inicio".
+3. Se abre como una app más y funciona sin internet.
+
+Nota: abrir index.html directamente desde archivos funciona, pero sin instalación ni modo sin conexión.
+Tus datos se guardan en el propio dispositivo (localStorage). Usa Historial > Exportar copia para no perderlos.
